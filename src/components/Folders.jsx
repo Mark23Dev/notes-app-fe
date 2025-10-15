@@ -1,14 +1,14 @@
-import Item from "./ItemList"
+import Item from "./Item";
 
 const Folders = () => {
   return (
-    <div className="w-64 h-full pt-3 flex-1 min-w-0">
-      <h1 className="heading">Folders</h1>
-      <Item />
-      <Item />
-      <Item />
+    <div className="mt-4">
+      <h2 className="text-gray-400 uppercase text-sm font-semibold mb-2">Folders</h2>
+      <Item title="Personal" />
+      <Item title="Work" />
+      <Item title="Archive" />
     </div>
   )
 }
 
-export default Folders
+export default Folders;

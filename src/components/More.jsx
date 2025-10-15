@@ -1,14 +1,14 @@
-import Item from "./ItemList"
+import Item from "./Item";
 
 const More = () => {
   return (
-    <div className="w-64 h-full pt-3 flex-1 min-w-0">
-      <h1 className="heading">More</h1>
-      <Item />
-      <Item />
-      <Item />
+    <div className="mt-6">
+      <h2 className="text-gray-400 uppercase text-sm font-semibold mb-2">More</h2>
+      <Item title="Templates" />
+      <Item title="Trash" />
+      <Item title="Settings" />
     </div>
   )
 }
 
-export default More
+export default More;
